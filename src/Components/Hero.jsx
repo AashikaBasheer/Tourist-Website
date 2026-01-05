@@ -10,9 +10,7 @@ export default function Hero() {
         <div className="title">
           <h1>TRAVEL TO EXPLORE</h1>
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere
-            natus, enim ipsam magnam odit deserunt itaque? Minima earum velit
-            tenetur!
+           Discover the world’s hidden treasures and create unforgettable memories with our personalized travel experiences tailored just for you!
           </p>
         </div>
         <div className="search">

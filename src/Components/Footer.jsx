@@ -5,7 +5,7 @@ import { AiFillInstagram } from "react-icons/ai";
 export default function Footer() {
   return (
     <FooterContainer>
-      <span>Copyright &copy; 2021 Travelo. All rights reserved</span><span>Priyanka Singh</span>
+      <span>Copyright &copy; 2025 Happy Travels. All rights reserved</span><span>Aashika</span>
       <ul className="links">
         <li>
           <a href="#hero">Home</a>

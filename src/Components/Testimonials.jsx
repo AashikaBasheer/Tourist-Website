@@ -9,40 +9,37 @@ export default function Testimonials() {
       <div className="testimonials">
         <div className="testimonial">
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
-            asperiores eaque.
+          I had a fantastic experience and would highly recommend this website to anyone looking to plan their next adventure. Thank you for making my trip unforgettable! 
           </p>
           <div className="info">
-            <img src={avatarImage} alt="" />
+            
             <div className="details">
-              <h4>Priyanka</h4>
+              <h4>Nandhini</h4>
               <span>Fresher-Full stack devloper</span>
             </div>
           </div>
         </div>
         <div className="testimonial">
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
-            asperiores eaque.
+          The website was incredibly user-friendly, making it easy to search for and compare different destinations.
           </p>
           <div className="info">
-            <img src={avatarImage} alt="" />
+            
             <div className="details">
-              <h4>Priyanka</h4>
-              <span>Fresher-Full stack devloper</span>
+              <h4>Hema Priya</h4>
+              <span>Software Developer</span>
             </div>
           </div>
         </div>
         <div className="testimonial">
           <p>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate
-            asperiores eaque.
+          I recently booked my vacation through this website and I found detailed information about each location, including attractions, accommodations, and local tips, which helped me plan the perfect itinerary.
           </p>
           <div className="info">
-            <img src={avatarImage} alt="" />
+            
             <div className="details">
-              <h4>Priyanka</h4>
-              <span>Fresher-Full stack devloper</span>
+              <h4>Sachin</h4>
+              <span>Assistant Professor</span>
             </div>
           </div>
         </div>
